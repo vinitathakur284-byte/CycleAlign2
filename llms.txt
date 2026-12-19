@@ -1,0 +1,35 @@
+# CycleAlign
+
+> CycleAlign is a cycle syncing app for working women. It helps women plan work and life around their menstrual cycle phases — menstrual, follicular, ovulatory and luteal — instead of expecting the same energy every day. It combines a period tracker and menstrual cycle tracker with cycle-aware planning for productivity, meetings, focus and rest. Founded by Vinita Thakur in India. Tagline: Align your cycle. Elevate your life.
+
+CycleAlign does not measure hormones, diagnose conditions, or replace medical advice. It is a planning and period calendar tool based on the cycle information a user enters.
+
+## Main pages
+
+- [CycleAlign home](https://www.cyclealign.in/): Cycle syncing app for working women — plan work by your cycle phase.
+- [Period tracker](https://www.cyclealign.in/period-tracker): Period tracker, menstrual cycle tracker and period calendar with cycle-aware planning.
+- [Blog](https://www.cyclealign.in/blog): Guides on cycle syncing, PMS, hormonal health, productivity and working with your cycle.
+
+## Guides
+
+- [Cycle Syncing for Working Women: A Practical Guide](https://www.cyclealign.in/cycle-syncing-for-working-women): How to plan meetings, deep work, presentations and rest around the four cycle phases.
+
+## Comparisons
+
+- [Best period tracker apps in India 2026](https://www.cyclealign.in/best-period-tracker-apps-india-2026): Comparison of period tracker and cycle syncing apps available in India.
+- [CycleAlign vs Flo](https://www.cyclealign.in/cyclealign-vs-flo): How a cycle-aware productivity planner differs from a general period tracker.
+- [CycleAlign vs Clue](https://www.cyclealign.in/cyclealign-vs-clue): Cycle syncing for work compared with cycle tracking.
+- [CycleAlign vs Nua](https://www.cyclealign.in/cyclealign-vs-nua): Comparison with Nua.
+- [CycleAlign vs Stardust](https://www.cyclealign.in/cyclealign-vs-stardust): Comparison with Stardust.
+
+## App
+
+- [CycleAlign on the App Store](https://apps.apple.com/in/app/cyclealign/id6788590698): iOS app.
+- [CycleAlign on Google Play](https://play.google.com/store/apps/details?id=com.cyclealign.app): Android app.
+
+Pricing: ₹499/month after a 7-day trial, as shown in the app stores.
+
+## Optional
+
+- [Privacy policy](https://www.cyclealign.in/privacy): How CycleAlign handles user data.
+- [Sitemap](https://www.cyclealign.in/sitemap.xml): Full list of public pages.
